@@ -1,0 +1,7 @@
+# Todo texto fica com fim de linha LF.
+* text=auto eol=lf
+*.png binary
+*.woff2 binary
+
+# Biblioteca de terceiros: fora das estatísticas de linguagem.
+site/vendor/** linguist-vendored

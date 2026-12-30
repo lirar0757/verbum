@@ -1,0 +1,16 @@
+# Chaves e configurações locais
+.env
+.env.*
+
+# Pacote para publicar
+*.zip
+
+# Ferramentas
+.netlify/
+supabase/.temp/
+node_modules/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
